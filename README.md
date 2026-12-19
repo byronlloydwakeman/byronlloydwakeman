@@ -11,7 +11,7 @@
 
 <h2>👩‍💻  About Me :</h2>
 
-<p>🗻 I am a software developer degree apprentice working at Fujitsu</p>
+<p>🗻 I am a software engineer working at Fujitsu</p>
 <p>🤖 I have a hobbyist background in robotics and building stuff. My proudest creations are my wind turbine and my cartesian robotic arm!</p>
 <br/>
 <p>I'm a software developer with three years of production experience building and maintaining Smart ticketing systems in Java at Fujitsu. My work has also included greenfield development as well as working directly with customers, walking them through Linux based installations.
